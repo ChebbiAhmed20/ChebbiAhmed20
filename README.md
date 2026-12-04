@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Ahmed Chebbi
 
-\<h3 align="center">
-&#x20; Engineering Student · Embedded Systems · Intelligent Systems · AI & Data
-\</h3>
+### Engineering Student | Embedded Systems | Intelligent Systems | AI & Data
 
-\<p align="center">   \<i>⚙️ Bridging the gap between hardware and software.\</i> \</p>
+⚙️ *Bridging the gap between hardware and software.*
 
-\<p align="center">   \<a href="[https://github.com/ChebbiAhmed20](https://github.com/ChebbiAhmed20)">     \<img src="[https://img.shields.io/badge/GitHub-ChebbiAhmed20-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-ChebbiAhmed20-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN/](https://www.linkedin.com/in/YOUR_LINKEDIN/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-ChebbiAhmed20-181717?style=for-the-badge&logo=github)](https://github.com/ChebbiAhmed20)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
 ---
 
@@ -20,7 +20,7 @@ I'm passionate about building intelligent systems that connect the physical and 
 - ⚡ Working with **ESP32, ARM, Embedded C/C++ & FreeRTOS**
 - 🌐 Building **Web Applications, APIs & Development Tools**
 - 📊 Exploring **Data Science, AI & System Observability**
-- 🎯 Currently preparing for **CCNA** and **DataCamp Data Scientist** certifications
+- 🎯 Preparing for **CCNA** and **DataCamp Data Scientist** certifications
 
 ---
 
@@ -28,22 +28,32 @@ I'm passionate about building intelligent systems that connect the physical and 
 
 ### 🔌 Embedded Systems & Hardware
 
-\<p>   \<img src="[https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=flat-square\&logo=c\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white](https://img.shields.io/badge/ESP32-E7352C?style=flat-square\&logo=espressif\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square\&logo=platformio\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/ARM-0091BD?style=flat-square&logo=arm&logoColor=white](https://img.shields.io/badge/ARM-0091BD?style=flat-square\&logo=arm\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/FreeRTOS-34495E?style=flat-square](https://img.shields.io/badge/FreeRTOS-34495E?style=flat-square)" /> \</p>
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white)
+![ARM](https://img.shields.io/badge/ARM-0091BD?style=flat-square&logo=arm&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-34495E?style=flat-square)
 
 ### 🌐 Software & Web Development
 
-\<p>   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=flat-square\&logo=vite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white](https://img.shields.io/badge/Electron-47848F?style=flat-square\&logo=electron\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white](https://img.shields.io/badge/WebSocket-010101?style=flat-square\&logo=socketdotio\&logoColor=white)" /> \</p>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square)
 
 ### 📊 DevOps & Observability
 
-\<p>   \<img src="[https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white](https://img.shields.io/badge/Grafana-F46800?style=flat-square\&logo=grafana\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square\&logo=prometheus\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Loki-F4A460?style=flat-square&logo=grafana&logoColor=white](https://img.shields.io/badge/Loki-F4A460?style=flat-square\&logo=grafana\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square\&logo=vitest\&logoColor=white)" /> \</p>
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Loki](https://img.shields.io/badge/Loki-F4A460?style=flat-square&logo=grafana&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 
 ### 📡 Communication & IoT
 
-- MQTT
-- WebSocket
-- Node-RED
-- Wi-Fi & Embedded Networking
+`MQTT` `WebSocket` `Node-RED` `Wi-Fi` `Embedded Networking`
 
 ---
 
@@ -51,72 +61,71 @@ I'm passionate about building intelligent systems that connect the physical and 
 
 ### 🤖 [Football Robot](https://github.com/ChebbiAhmed20/Football-Robot)
 
-\<sub>ISC · Embedded Systems · Robotics\</sub>
+*ISC Club Project · Embedded Systems · Robotics*
 
 An ESP32-powered football robot featuring differential-drive control and a wireless web interface.
 
 **Highlights:**
-
 - ESP32-hosted Wi-Fi access point
 - Real-time control through WebSocket
 - TypeScript + Vite web controller
 - Layered firmware architecture (Core Logic / HAL / Network)
-- Failsafe mechanism for safer operation
+- Failsafe mechanism
 - Node.js mock robot for testing without physical hardware
 
-`ESP32` `C++` `PlatformIO` `TypeScript` `Vite` `WebSocket`
+**Technologies:** `ESP32` `C++` `PlatformIO` `TypeScript` `Vite` `WebSocket`
 
 ---
 
 ### 📊 [Grafana + Loki + Prometheus](https://github.com/ChebbiAhmed20/test-grafana-loki-prometheus)
 
-\<sub>DevOps · Observability · Monitoring\</sub>
+*DevOps · Observability · Monitoring*
 
 A hands-on project exploring modern monitoring and observability tools.
 
 **Highlights:**
-
-- Exploring metrics with Prometheus
+- Metrics collection with Prometheus
 - Log aggregation using Loki
 - Data visualization with Grafana
-- Understanding observability workflows
+- Exploring observability workflows
 
-`Grafana` `Loki` `Prometheus`
+**Technologies:** `Grafana` `Loki` `Prometheus`
 
 ---
 
 ### 📡 ESP32 IoT Hub
 
-\<sub>Internet of Things · Embedded Development\</sub>
+*Internet of Things · Embedded Development*
 
-A multi-sensor IoT hub built around ESP32, collecting sensor data and publishing it through MQTT.
+A multi-sensor IoT hub built around ESP32, collecting sensor data and publishing it through MQTT to Node-RED.
 
 **Highlights:**
-
 - Multi-sensor data acquisition
 - MQTT communication
 - Node-RED integration
 - Real-time IoT data flow
 
-`ESP32` `C++` `MQTT` `Node-RED`
+**Technologies:** `ESP32` `C++` `MQTT` `Node-RED`
 
 ---
 
 ### 🦷 Virela
 
-\<sub>Desktop Development · Software Engineering\</sub>
+*Desktop Development · Software Engineering*
 
 An Electron-based desktop application designed for dental practice management.
 
-`Electron` `TypeScript` `Desktop Development`
+**Technologies:** `Electron` `TypeScript` `Desktop Development`
 
 ---
 
-## 📈 GitHub Activity
+## 📈 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=ChebbiAhmed20&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=ChebbiAhmed20\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ChebbiAhmed20&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ChebbiAhmed20\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ChebbiAhmed20&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=ChebbiAhmed20&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ChebbiAhmed20\&theme=tokyonight\&hide_border=true)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ChebbiAhmed20&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=ChebbiAhmed20&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -130,8 +139,14 @@ An Electron-based desktop application designed for dental practice management.
 
 ---
 
-\<p align="center">
-&#x20; \<b>⚙️ Build · Experiment · Learn · Repeat 🚀\</b>
-&#x20; \<br/>
-&#x20; \<i>Always curious. Always building.\</i>
-\</p>
+## 🤝 Let's Connect
+
+I'm always interested in collaborating on projects involving embedded systems, robotics, IoT, and intelligent software.
+
+Feel free to explore my repositories and connect with me!
+
+---
+
+⚙️ **Build · Experiment · Learn · Repeat** 🚀
+
+*Always curious. Always building.*
